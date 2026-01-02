@@ -1,0 +1,59 @@
+/* BookCarrito.css */
+
+.book-carrito {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #ccc;
+  align-items: center;
+}
+
+.book-carrito__cover {
+  width: 60px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.book-carrito__info {
+  flex: 1; /* ocupa el espacio restante */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.book-carrito__title {
+  font-weight: bold;
+  margin: 0 0 0.3rem 0;
+  font-size: 0.95rem;
+}
+
+.book-carrito__description {
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 0.3rem;
+}
+
+.book-carrito__quantity {
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Botón eliminar alineado a la derecha */
+.book-carrito__remove {
+  align-self: flex-start;
+  padding: 0.3rem 0.5rem;
+  background-color: #c0392b; /* rojo cálido librería */
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.book-carrito__remove:hover {
+  background-color: #922b21;
+  transform: translateY(-1px);
+}

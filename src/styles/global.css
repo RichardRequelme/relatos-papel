@@ -1,0 +1,30 @@
+/* global.css */
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Tipografía global */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Colores globales */
+:root {
+  --color-primary: #007bff;
+  --color-secondary: #6c757d;
+  --color-background: #f9f9f9;
+  --color-text: #333;
+}
+
+/* Botones globales (opcional) */
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.2s;
+}

@@ -1,0 +1,85 @@
+/* Checkout.css */
+/* Animación de entrada de la página */
+.page {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeIn 0.8s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Main del checkout */
+.checkout {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: 'Georgia', serif;
+}
+
+.checkout__title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #c0392b; /* rojo cálido librería */
+  margin-bottom: 1rem;
+}
+
+/* Lista de libros */
+.checkout__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+/* Mensaje cuando no hay items */
+.checkout__empty {
+  text-align: center;
+  color: #555;
+  font-size: 1rem;
+}
+
+/* Botón de compra */
+.checkout__buy {
+  width: 100%;
+  padding: 0.7rem;
+  background-color: #e67e22; /* naranja librería */
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.checkout__buy:hover {
+  background-color: #d35400;
+  transform: translateY(-2px);
+}
+
+/* Botón volver al home */
+.checkout__back {
+  margin-top: 1rem;
+  background: #c0392b;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.checkout__back:hover {
+  background-color: #922b21;
+  transform: translateY(-1px);
+}
+
+/* Botón eliminar dentro de BookCarrito (override si quieres más grande en checkout) */
+.book-carrito__remove {
+  padding: 0.4rem 0.6rem;
+  font-size: 0.85rem;
+}

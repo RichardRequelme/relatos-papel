@@ -1,0 +1,72 @@
+.book-card {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  margin: 0.5rem;
+  width: 200px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* fuerza que botones estén abajo */
+  background-color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.book-card__cover {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.book-card__title {
+  font-size: 1.1rem;
+  margin: 0.5rem 0 0.3rem 0;
+}
+
+.book-card__author {
+  color: #555;
+  margin-bottom: 0.3rem;
+  font-size: 0.95rem;
+}
+
+.book-card__description {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.book-card__rating {
+  margin-bottom: 0.5rem;
+}
+
+/* Contenedor de botones alineados al fondo */
+.book-card__buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: auto; /* fuerza que los botones queden abajo */
+}
+
+/* Estilo uniforme para los botones */
+.book-card__button {
+  flex: 1; /* todos los botones mismo tamaño */
+  padding: 0.5rem;
+  background-color: #991c09; /* naranja librería */
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.book-card__button:hover {
+  background-color: #d35400; /* naranja más oscuro al hover */
+  transform: translateY(-2px);
+}

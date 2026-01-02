@@ -1,0 +1,81 @@
+/* BookPage.css */
+/* Animación de entrada de la página */
+.page {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.book-page {
+  padding: 1rem;
+}
+
+.book-page__back {
+  padding: 0.5rem 1rem;
+  background-color: #e67e22; /* naranja librería */
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.book-page__back:hover {
+  background-color: #d35400;
+}
+
+.book-page__container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.book-page__cover {
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.book-page__details {
+  flex: 1;
+  min-width: 250px;
+}
+
+.book-page__title {
+  font-family: 'Georgia', serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.book-page__author,
+.book-page__rating,
+.book-page__price,
+.book-page__description {
+  margin: 0.3rem 0;
+}
+
+.book-page__button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #e67e22;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.book-page__button:hover {
+  background-color: #d35400;
+}

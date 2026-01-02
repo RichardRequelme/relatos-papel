@@ -1,0 +1,20 @@
+/* Footer.css */
+
+.footer {
+  background-color: #c0392b; /* rojo cálido igual que header */
+  color: #fdf6f0;           /* texto claro */
+  text-align: center;
+  padding: 1rem 2rem;
+  border-top: 1px solid #922b21; /* borde rojo oscuro */
+  font-family: 'Georgia', serif; /* fuente tipo librería */
+}
+
+.footer__text {
+  margin: 0.3rem 0;
+  font-size: 0.95rem;
+}
+
+.footer__highlight {
+  color: #e67e22; /* naranja tipo librería, mismo botón */
+  font-weight: bold;
+}

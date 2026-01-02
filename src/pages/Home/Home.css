@@ -1,0 +1,67 @@
+/* Home.css */
+/* Animación de entrada suave: fade + pequeño slide */
+.page {
+  opacity: 0;
+  transform: translateY(10px); /* desplazamiento muy sutil */
+  animation: slideFade 1s ease-out forwards;
+}
+
+@keyframes slideFade {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Contenedor principal */
+.home {
+  padding: 2rem;
+  font-family: 'Georgia', serif;
+  background-color: #fdf6f0; /* fondo claro */
+  min-height: 80vh;
+}
+
+/* Título principal */
+.home__title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #c0392b; /* rojo cálido */
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* Contenedor de búsqueda */
+.home__search {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+/* Contenedor de libros - horizontal y responsive */
+.home__books {
+  display: flex;
+  flex-wrap: wrap; /* permite que se ajusten en varias filas si es necesario */
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* Cada libro - efecto hover */
+.home__books .book-card {
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.home__books .book-card:hover {
+  transform: translateY(-5px);
+  background-color: #c0392b; /* rojo cálido al pasar el mouse */
+  color: #fff; /* cambia texto a blanco para contraste */
+}
+
+/* Ajuste del texto dentro de los libros en hover */
+.home__books .book-card:hover h3,
+.home__books .book-card:hover p {
+  color: #fff;
+}

@@ -1,0 +1,75 @@
+/* Carrito.css */
+
+/* Overlay semi-transparente */
+.carrito-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: flex-end;
+  z-index: 1000;
+}
+
+/* Panel del carrito */
+.carrito-panel {
+  width: 300px;
+  height: 100%;
+  background-color: #fff;
+  padding: 1rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Botón de cerrar */
+.carrito-panel__close {
+  align-self: flex-end;
+  background: #c0392b; /* rojo cálido */
+  color: #fff;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  transition: background-color 0.2s;
+}
+
+.carrito-panel__close:hover {
+  background-color: #922b21;
+}
+
+/* Título del carrito */
+.carrito-panel__title {
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #c0392b;
+}
+
+/* Mensaje cuando no hay productos */
+.carrito-panel__empty {
+  text-align: center;
+  color: #555;
+  font-size: 0.95rem;
+  margin-top: 1rem;
+}
+
+/* Botón de checkout */
+.carrito-panel__checkout {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.6rem;
+  background-color: #e67e22; /* naranja librería */
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.carrito-panel__checkout:hover {
+  background-color: #d35400;
+  transform: translateY(-2px);
+}
